@@ -1,116 +1,272 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101411">
-  <meta name="description" content="Nicotine Puff — an online store for vape devices, e-cigarettes and accessories. Coming soon in Islamabad, Pakistan.">
-  <title>Nicotine Puff — Coming Soon</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8ebff">
+  <meta name="description" content="Nicotine Puff is an upcoming online vape store for adults in Pakistan. Watch the seven-chapter premiere, explore the Vaporesso Vibe in 360 degrees, and preview the collection.">
+  <title>Nicotine Puff | Vape Store Coming Soon</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/film-opening.webp" as="image" media="(min-width: 701px)">
+  <link rel="preload" href="assets/film-opening-small.webp" as="image" media="(max-width: 700px)">
+  <link rel="stylesheet" href="styles.css">
+  <script src="vapor.js" defer></script>
+  <script src="premiere.js" defer></script>
+  <script src="experience.js" defer></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Nicotine Puff home">
-      <span class="brand-mark"><span></span><span></span><span></span></span>
-      <span>NICOTINE<span class="brand-light">PUFF</span><small>ISLAMABAD · PAKISTAN</small></span>
+    <a href="#opening" class="brand" aria-label="Nicotine Puff home">
+      <img src="assets/icon.svg" alt="" width="32" height="32"><span>Nicotine Puff</span>
     </a>
-    <nav class="desktop-nav" aria-label="Main navigation">
-      <a class="active" href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+    <nav class="navigation" aria-label="Main">
+      <a href="#opening" aria-current="location">Premiere</a>
+      <a href="#studio">360° View</a>
+      <a href="#collection">Collection</a>
     </nav>
-    <a class="header-link" href="mailto:hello@nicotinepuff.com">Get in touch <span>↗</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="header-actions">
+      <button class="motion-toggle" type="button" aria-label="Reduce motion" aria-pressed="false" hidden>
+        <span class="motion-icon" aria-hidden="true"></span><span class="motion-text">Motion</span>
+      </button>
+      <a href="#launch" class="launch-link">Coming soon</a>
+    </div>
+    <div class="page-progress" aria-hidden="true"></div>
   </header>
 
-  <main id="home">
-    <section class="hero">
-      <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> SOMETHING NEW IS ON THE WAY</div>
-        <h1>A fresh<br>online <em>destination.</em></h1>
-        <p class="hero-description">Nicotine Puff is getting ready to launch. A dedicated online destination for vape devices, e-cigarettes, disposable puffs and accessories.</p>
-        <div class="launch-line"><span class="line"></span><span>LAUNCHING SOON</span><span class="line"></span></div>
-        <div class="hero-actions">
-          <a class="primary-button" href="mailto:hello@nicotinepuff.com">Stay in the loop <span>↗</span></a>
-          <a class="text-button" href="#about">Discover our store <span>↓</span></a>
+  <main id="main" tabindex="-1">
+    <section class="film" id="opening" aria-labelledby="opening-title">
+      <div class="film-stage">
+        <div class="film-scene scene-opening" id="premiere-intro">
+          <picture class="scene-set" aria-hidden="true">
+            <source media="(max-width: 700px)" srcset="assets/film-opening-small.webp">
+            <img src="assets/film-opening.webp" alt="" width="1672" height="941" fetchpriority="high">
+          </picture>
+          <img class="scene-still" src="assets/film-device.webp" alt="" width="900" height="850" fetchpriority="high">
+          <div class="scene-copy film-head">
+            <p class="overline"><span></span> Vape Store / Coming Soon</p>
+            <h1 id="opening-title">Nicotine <em>Puff.</em></h1>
+            <p class="scene-intro">An online vape store for adults in Pakistan.</p>
+            <a href="#premiere-pod" class="button button-blue" id="film-play">Explore the premiere</a>
+          </div>
         </div>
-        <p class="location"><span class="pin">⌖</span> Based in Islamabad, Pakistan</p>
-      </div>
 
-      <div class="hero-art reveal" aria-label="Abstract product-inspired artwork">
-        <div class="art-orbit orbit-a"></div>
-        <div class="art-orbit orbit-b"></div>
-        <div class="art-glow"></div>
-        <div class="art-label label-top">THE NEXT<br>CHAPTER <span>↗</span></div>
-        <div class="device device-back"><div class="device-cap"></div><div class="device-window"></div><div class="device-base"></div></div>
-        <div class="device device-front"><div class="device-cap"></div><div class="device-window"></div><div class="device-base"></div><div class="device-light"></div></div>
-        <div class="art-label label-bottom"><span class="tiny-dot"></span> NICOTINE PUFF <small>EST. 2026</small></div>
-        <div class="art-number">01</div>
+        <div class="film-scene scene-pod" id="premiere-pod">
+          <picture class="scene-set" aria-hidden="true">
+            <source media="(max-width: 700px)" srcset="assets/film-pod-small.webp">
+            <img src="assets/film-pod.webp" alt="" width="1672" height="941" decoding="async" loading="lazy">
+          </picture>
+          <img class="scene-still scene-crop-pod" src="assets/film-macro.webp" alt="" width="900" height="850" decoding="async" loading="lazy">
+          <div class="scene-copy">
+            <p class="overline"><span></span> Pod &amp; Coil</p>
+            <h2>Inside<br><em>the pod.</em></h2>
+            <dl class="scene-specs">
+              <div><dt>Pod capacity</dt><dd>4.5 <small>mL</small></dd></div>
+              <div><dt>Included coil</dt><dd>0.8 <small>Ω</small></dd></div>
+            </dl>
+            <p class="scene-intro">A translucent mouthpiece sits above the included dual-mesh pod.</p>
+          </div>
+        </div>
+
+        <div class="film-scene scene-power" id="premiere-power">
+          <picture class="scene-set" aria-hidden="true">
+            <source media="(max-width: 700px)" srcset="assets/film-power-small.webp">
+            <img src="assets/film-power.webp" alt="" width="1672" height="941" decoding="async" loading="lazy">
+          </picture>
+          <img class="scene-still scene-crop-power" src="assets/film-macro.webp" alt="" width="900" height="850" decoding="async" loading="lazy">
+          <div class="scene-copy">
+            <p class="overline"><span></span> Battery &amp; Display</p>
+            <h2>Power<br><em>in view.</em></h2>
+            <dl class="scene-specs">
+              <div><dt>Built-in battery</dt><dd>1,100 <small>mAh</small></dd></div>
+            </dl>
+            <p class="scene-intro">Look closely at the front display for the battery readout and power setting.</p>
+          </div>
+        </div>
+
+        <div class="film-scene scene-finish" id="premiere-finish">
+          <picture class="scene-set" aria-hidden="true">
+            <source media="(max-width: 700px)" srcset="assets/film-finish-small.webp">
+            <img src="assets/film-finish.webp" alt="" width="1672" height="941" decoding="async" loading="lazy">
+          </picture>
+          <img class="scene-still" src="assets/spin/x06.webp" alt="" width="530" height="500" decoding="async" loading="lazy">
+          <div class="scene-copy">
+            <p class="overline"><span></span> The Finish</p>
+            <h2>Turbo<br><em>blue.</em></h2>
+            <ul class="finish-palette" aria-label="Device finish">
+              <li><span class="swatch swatch-blue"></span>Blue shell</li>
+              <li><span class="swatch swatch-coral"></span>Orange stripe</li>
+            </ul>
+            <p class="scene-intro">The orange center stripe frames the display on the metallic blue body.</p>
+          </div>
+        </div>
+
+        <div class="film-scene scene-profile" id="premiere-profile">
+          <picture class="scene-set" aria-hidden="true">
+            <source media="(max-width: 700px)" srcset="assets/film-profile-small.webp">
+            <img src="assets/film-profile.webp" alt="" width="1672" height="941" decoding="async" loading="lazy">
+          </picture>
+          <img class="scene-still" src="assets/spin/x12.webp" alt="" width="530" height="500" decoding="async" loading="lazy">
+          <div class="scene-copy">
+            <p class="overline"><span></span> Side Profile</p>
+            <h2>Look<br><em>closer.</em></h2>
+            <p class="scene-intro">See the side profile and charging port as the Vibe turns.</p>
+            <dl class="scene-kit">
+              <div><dt>Included accessories</dt><dd>USB-C cable, manual, and warranty card.</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="film-scene scene-reveal" id="premiere-reveal">
+          <picture class="scene-set" aria-hidden="true">
+            <source media="(max-width: 700px)" srcset="assets/film-second-small.webp">
+            <img src="assets/film-second.webp" alt="" width="1672" height="941" decoding="async" loading="lazy">
+          </picture>
+          <img class="scene-still" src="assets/spin/x21.webp" alt="" width="530" height="500" decoding="async" loading="lazy">
+          <div class="scene-copy">
+            <p class="overline"><span></span> Vaporesso Vibe</p>
+            <h2>Every<br><em>angle.</em></h2>
+            <p class="scene-intro">Take over the camera. Rotate the Turbo Blue device or tilt it for a closer look.</p>
+            <a href="#studio" class="button button-blue" id="reveal-viewer">Open the 360° viewer</a>
+          </div>
+        </div>
+
+        <div class="film-scene scene-handoff" id="premiere-collection">
+          <picture class="scene-set" aria-hidden="true">
+            <source media="(max-width: 700px)" srcset="assets/film-collection-small.webp">
+            <img src="assets/film-collection.webp" alt="" width="1672" height="941" decoding="async" loading="lazy">
+          </picture>
+          <div class="scene-lineup">
+            <figure class="lineup-card lineup-kit">
+              <img src="assets/pod-silver.webp" alt="" width="151" height="650" loading="lazy" decoding="async">
+              <figcaption>Vaporesso XROS 5 Mini</figcaption>
+            </figure>
+            <figure class="lineup-card lineup-liquid">
+              <img src="assets/catalog-liquid.webp" alt="" width="500" height="500" loading="lazy" decoding="async">
+              <figcaption>Drip Down Krush</figcaption>
+            </figure>
+          </div>
+          <div class="scene-copy">
+            <p class="overline"><span></span> Store Preview</p>
+            <h2>More to<br><em>explore.</em></h2>
+            <p class="scene-intro">Preview pod kits, disposables, e-liquids, pods, and coils ahead of the store opening.</p>
+            <a href="#collection" class="button button-blue">Explore the collection</a>
+          </div>
+        </div>
+
+        <div class="film-effects" aria-hidden="true">
+          <div class="light-sweep"></div>
+          <div class="scan-lines"></div>
+          <canvas class="vapor-field" id="vapor-field" hidden></canvas>
+          <canvas class="vapor-field" id="mist-field" hidden></canvas>
+        </div>
+        <div class="film-product" aria-hidden="true">
+          <span class="product-shadow"></span>
+          <img class="film-device film-poster" src="assets/film-device.webp" alt="" width="900" height="850">
+          <img class="film-device film-macro" src="assets/film-macro.webp" alt="" width="900" height="850" decoding="async">
+          <img class="film-device film-spin" src="assets/spin/x00.webp" alt="" width="530" height="500" decoding="async">
+        </div>
+
+        <div class="film-controls" id="film-controls" hidden>
+          <div class="film-control-top">
+            <span class="film-scroll"><span></span> Scroll the premiere</span>
+            <button class="player-toggle" type="button" id="player-toggle" aria-label="Play the premiere"><span class="player-icon" aria-hidden="true"></span><span class="player-label">Play</span></button>
+          </div>
+          <nav class="chapter-list" aria-label="Premiere chapters">
+            <button type="button" data-chapter="0" aria-current="step" aria-controls="premiere-intro"><span>Intro</span></button>
+            <button type="button" data-chapter="1" aria-controls="premiere-pod"><span>Pod</span></button>
+            <button type="button" data-chapter="2" aria-controls="premiere-power"><span>Power</span></button>
+            <button type="button" data-chapter="3" aria-controls="premiere-finish"><span>Finish</span></button>
+            <button type="button" data-chapter="4" aria-controls="premiere-profile"><span>Side</span></button>
+            <button type="button" data-chapter="5" aria-controls="premiere-reveal"><span>360°</span></button>
+            <button type="button" data-chapter="6" aria-controls="premiere-collection"><span>Store</span></button>
+          </nav>
+          <a class="film-skip" href="#studio">Skip to viewer</a>
+          <div class="film-timeline">
+            <label class="sr-only" for="premiere-seek">Premiere timeline</label>
+            <input id="premiere-seek" type="range" min="0" max="240" step="1" value="0" aria-valuetext="0 seconds of 24">
+            <output id="premiere-time" for="premiere-seek" aria-hidden="true">0:00 / 0:24</output>
+          </div>
+        </div>
       </div>
-      <div class="scroll-note"><span></span> SCROLL TO EXPLORE</div>
     </section>
 
-    <section class="intro-section" id="about">
-      <div class="section-kicker reveal">01 / A LITTLE INTRODUCTION</div>
-      <div class="intro-grid">
-        <h2 class="reveal">A simpler way<br>to find <em>your gear.</em></h2>
-        <div class="intro-copy reveal">
-          <p>We're building a straightforward online shopping experience, bringing a considered range of devices and accessories together in one place.</p>
-          <p>From the first look to the final detail, our focus is on clear product information, easy browsing and a store experience that feels effortless.</p>
-        </div>
+    <section class="studio section-pad" id="studio" aria-labelledby="studio-title">
+      <div class="studio-copy">
+        <p class="overline"><span></span> 360° Product View</p>
+        <h2 id="studio-title">Vaporesso<br><em>Vibe.</em></h2>
+        <p class="description">Inspect the Turbo Blue pod kit from the front, sides, and back. Drag the device or use the angle control.</p>
+        <dl class="specs">
+          <div><dt>Battery</dt><dd>1,100 mAh</dd></div>
+          <div><dt>Pod capacity</dt><dd>4.5 mL</dd></div>
+          <div><dt>Included pod</dt><dd>0.8 Ω dual mesh</dd></div>
+        </dl>
       </div>
-      <div class="category-strip reveal">
-        <div><span>01</span><strong>Vape devices</strong><i>↗</i></div>
-        <div><span>02</span><strong>E-cigarettes</strong><i>↗</i></div>
-        <div><span>03</span><strong>Disposable puffs</strong><i>↗</i></div>
-        <div><span>04</span><strong>Accessories</strong><i>↗</i></div>
+      <figure class="viewer">
+        <div class="viewer-stage" id="viewer-stage">
+          <div class="viewer-floor" aria-hidden="true"></div>
+          <span class="viewer-tick tick-top" aria-hidden="true"></span>
+          <span class="viewer-tick tick-bottom" aria-hidden="true"></span>
+          <img id="viewer-image" src="assets/spin/x00.webp" alt="Vaporesso Vibe in Turbo Blue" width="530" height="500" draggable="false" decoding="async" loading="lazy">
+          <span class="viewer-tag">Turbo Blue</span>
+        </div>
+        <div class="viewer-tools" id="viewer-tools" hidden>
+          <div class="axis-options" role="group" aria-label="Rotation axis">
+            <button type="button" data-axis="x" aria-pressed="true">Rotate</button>
+            <button type="button" data-axis="y" aria-pressed="false">Tilt</button>
+          </div>
+          <label class="angle-control">
+            <span class="sr-only">Viewing angle</span>
+            <input id="angle" type="range" min="0" max="23" step="1" value="0" aria-valuetext="0 degrees">
+            <output id="angle-display" for="angle" aria-hidden="true">0°</output>
+          </label>
+          <button id="spin-toggle" type="button" class="spin-toggle" aria-pressed="false" aria-label="Auto-rotate">Auto</button>
+        </div>
+      </figure>
+    </section>
+
+    <section class="collection section-pad" id="collection" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <div><p class="overline"><span></span> Store Preview</p><h2 id="collection-title">The <em>collection.</em></h2></div>
+        <p class="description">A first look at four product categories ahead of the store opening.</p>
+      </div>
+      <div class="catalog-grid">
+        <figure class="catalog-card" style="--tint:#e1ebff">
+          <div class="card-art"><img src="assets/pod-silver.webp" alt="Silver Vaporesso XROS 5 Mini" width="151" height="650" loading="lazy"></div>
+          <figcaption><strong>Pod Kits</strong><span>Vaporesso XROS 5 Mini</span></figcaption>
+        </figure>
+        <figure class="catalog-card" style="--tint:#f4e7fe">
+          <div class="card-art"><img src="assets/catalog-disposable.webp" alt="Geek Bar Pulse 15K with its packaging" width="500" height="500" loading="lazy"></div>
+          <figcaption><strong>Disposables</strong><span>Geek Bar Pulse 15K</span></figcaption>
+        </figure>
+        <figure class="catalog-card" style="--tint:#f5f6ce">
+          <div class="card-art"><img src="assets/catalog-liquid.webp" alt="Drip Down Krush bottle and packaging" width="500" height="500" loading="lazy"></div>
+          <figcaption><strong>E-Liquids</strong><span>Drip Down Krush</span></figcaption>
+        </figure>
+        <figure class="catalog-card" style="--tint:#dff5f2">
+          <div class="card-art"><img src="assets/catalog-pod.webp" alt="OXVA XLIM replacement pod" width="500" height="500" loading="lazy"></div>
+          <figcaption><strong>Pods &amp; Coils</strong><span>OXVA XLIM Top Fill</span></figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="contact-card reveal">
-        <div>
-          <div class="section-kicker">02 / KEEP IN TOUCH</div>
-          <h2>We’ll be<br><em>right here.</em></h2>
-          <p>Have a question about the upcoming store? Send us a message.</p>
-        </div>
-        <a class="contact-email" href="mailto:hello@nicotinepuff.com">hello@nicotinepuff.com <span>↗</span></a>
-      </div>
-      <div class="contact-meta">
-        <div><span>LOCATION</span><strong>Islamabad, Pakistan</strong></div>
-        <div><span>WEBSITE</span><strong>nicotinepuff.com</strong></div>
-        <div><span>STATUS</span><strong><i class="status-dot"></i> Preparing for launch</strong></div>
+    <section class="launch section-pad" id="launch" aria-labelledby="launch-title">
+      <div class="launch-rays" aria-hidden="true"></div>
+      <div class="launch-content">
+        <p class="overline"><span></span> Nicotine Puff Online</p>
+        <h2 id="launch-title">Coming <em>soon.</em></h2>
+        <a href="#opening" class="button button-blue">Replay the premiere</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <a class="footer-brand" href="#home">NICOTINE<span>PUFF</span></a>
-    <p>© <span id="year"></span> Nicotine Puff. All rights reserved.</p>
-    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+  <footer class="footer section-pad">
+    <a href="#opening" class="brand" aria-label="Nicotine Puff home">
+      <img src="assets/icon.svg" alt="" width="30" height="30"><span>Nicotine Puff</span>
+    </a>
+    <span>For adults only</span>
+    <a href="#opening">Back to top</a>
   </footer>
-
-  <div class="age-overlay" id="ageOverlay" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
-    <div class="age-card">
-      <div class="brand-mark age-mark"><span></span><span></span><span></span></div>
-      <div class="eyebrow"><span class="eyebrow-dot"></span> AGE-RESTRICTED PRODUCTS</div>
-      <h2 id="ageTitle">Are you 18<br>or older?</h2>
-      <p>This website contains information about age-restricted nicotine products. Please confirm that you meet the legal age requirement applicable in your location.</p>
-      <div class="age-actions">
-        <button id="ageYes" class="primary-button">Yes, I’m 18 or older <span>↗</span></button>
-        <button id="ageNo" class="text-button">No, take me back</button>
-      </div>
-      <small>By entering, you confirm your age. This is an informational age check, not legal advice.</small>
-    </div>
-  </div>
-
-  <script src="animate.js"></script>
-  <script src="script.js"></script>
 </body>
 </html>
